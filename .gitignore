@@ -1,0 +1,76 @@
+# ==========================================
+# GhostsLeaderPack - Production .gitignore
+# ==========================================
+
+# ------------------------------------------
+# Development & Planning (not for release)
+# ------------------------------------------
+plan/
+CLAUDE.md
+.claude/
+
+# ------------------------------------------
+# Working & Unused Assets
+# ------------------------------------------
+working/
+art/leaders/unused/
+art/leaders/collar_template.png
+
+# ------------------------------------------
+# OS Generated Files
+# ------------------------------------------
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ------------------------------------------
+# Editor & IDE Files
+# ------------------------------------------
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+.project
+.settings/
+*.code-workspace
+
+# ------------------------------------------
+# Backup & Temp Files
+# ------------------------------------------
+*.bak
+*.backup
+*.tmp
+*.temp
+*.orig
+*.log
+
+# ------------------------------------------
+# Build Artifacts (if any)
+# ------------------------------------------
+dist/
+build/
+*.zip
+
+# ------------------------------------------
+# Python (if using build scripts)
+# ------------------------------------------
+__pycache__/
+*.py[cod]
+.env
+.venv/
+venv/
+
+# ------------------------------------------
+# Node.js (if using build tools)
+# ------------------------------------------
+node_modules/
+npm-debug.log
+yarn-error.log

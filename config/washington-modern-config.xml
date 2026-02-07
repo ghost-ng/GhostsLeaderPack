@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+    <!-- Modern Age UI: LeaderUnlocks -->
+    <LeaderUnlocks>
+        <Row LeaderDomain="StandardLeaders" LeaderType="LEADER_WASHINGTON" AgeDomain="StandardAges" AgeType="AGE_MODERN" Type="CIVILIZATION_AMERICA" Kind="KIND_CIVILIZATION" Name="LOC_CIVILIZATION_AMERICA_NAME" Description="LOC_CIVILIZATION_AMERICA_DESCRIPTION" Icon="CIVILIZATION_AMERICA"/>
+        <Row LeaderDomain="StandardLeaders" LeaderType="LEADER_WASHINGTON" AgeDomain="StandardAges" AgeType="AGE_MODERN" Type="CIVILIZATION_FRENCH_EMPIRE" Kind="KIND_CIVILIZATION" Name="LOC_CIVILIZATION_FRENCH_EMPIRE_NAME" Description="LOC_CIVILIZATION_FRENCH_EMPIRE_DESCRIPTION" Icon="CIVILIZATION_FRENCH_EMPIRE"/>
+    </LeaderUnlocks>
+
+    <!-- Modern Age UI: LeaderCivilizationBias -->
+    <LeaderCivilizationBias>
+        <Row CivilizationDomain="StandardCivilizations" CivilizationType="CIVILIZATION_AMERICA" LeaderDomain="StandardLeaders" LeaderType="LEADER_WASHINGTON" Bias="4" ReasonType="LOC_UNLOCK_PLAY_AS_WASHINGTON_AMERICA_TOOLTIP" ChoiceType="LOC_CREATE_GAME_HISTORICAL_CHOICE"/>
+        <Row CivilizationDomain="StandardCivilizations" CivilizationType="CIVILIZATION_FRENCH_EMPIRE" LeaderDomain="StandardLeaders" LeaderType="LEADER_WASHINGTON" Bias="3" ReasonType="LOC_UNLOCK_PLAY_AS_WASHINGTON_FRENCH_EMPIRE_TOOLTIP" ChoiceType="LOC_CREATE_GAME_STRATEGIC_CHOICE"/>
+    </LeaderCivilizationBias>
+</Database>

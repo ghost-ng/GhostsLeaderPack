@@ -1,0 +1,35 @@
+<?xml version="1.0" ?>
+<Database>
+    <EnglishText>
+		<!--Washington Main Menu Char Select Text-->
+		<Row Tag="LOC_MAIN_CHAR_SELECT_LEADER_WASHINGTON_ANY">
+			<Text>Liberty, when it begins to take root, is a plant of rapid growth.</Text>
+		</Row>
+
+		<!--Washington Statement Text-->
+		<Row Tag="LOC_DIPLO_FIRST_MEET_NEAR_INITIATOR_LEADER_WASHINGTON_ANY">
+			<Text>I am George Washington, Commander of the Continental Army. Let us speak as equals.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_FIRST_MEET_NEAR_RECIPIENT_LEADER_WASHINGTON_ANY">
+			<Text>Welcome, friend. I trust your intentions are as honorable as your reputation suggests.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_FIRST_MEET_NO_MANS_LEADER_WASHINGTON_ANY">
+			<Text>We meet far from either of our homelands. Perhaps that is fitting for a fresh start.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_DECLARE_WAR_INITIATOR_LEADER_WASHINGTON_ANY">
+			<Text>The time for diplomacy has passed. Now we speak with cannon and musket.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_DECLARE_WAR_RECIPIENT_LEADER_WASHINGTON_ANY">
+			<Text>If we must fight, we shall fight. My soldiers have crossed frozen rivers for less.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_DEFEAT_AI_LEADER_WASHINGTON_ANY">
+			<Text>I have always walked a fine line between triumph and disaster. Today, disaster prevails.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_MAKE_DEAL_ACCEPTED_LEADER_WASHINGTON">
+			<Text>A fair agreement. You have my word, and my word is my bond.</Text>
+		</Row>
+		<Row Tag="LOC_DIPLO_MAKE_DEAL_REJECTED_LEADER_WASHINGTON">
+			<Text>I cannot accept terms that dishonor my nation. Propose something more equitable.</Text>
+		</Row>
+    </EnglishText>
+</Database>

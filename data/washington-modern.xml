@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+    <!-- Modern Age: LeaderCivPriorities for AI -->
+    <LeaderCivPriorities>
+        <Row Leader="LEADER_WASHINGTON" Civilization="CIVILIZATION_AMERICA" Priority="4"/>
+        <Row Leader="LEADER_WASHINGTON" Civilization="CIVILIZATION_FRENCH_EMPIRE" Priority="3"/>
+    </LeaderCivPriorities>
+</Database>

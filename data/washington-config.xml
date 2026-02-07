@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+    <!-- Shell/Config database for leader picker UI -->
+
+    <!-- Leader entry for selection screen -->
+    <Leaders>
+        <Row LeaderType="LEADER_WASHINGTON" LeaderName="LOC_LEADER_WASHINGTON_NAME" LeaderDescription="LOC_LEADER_WASHINGTON_DESCRIPTION" LeaderIcon="LEADER_WASHINGTON"/>
+    </Leaders>
+
+    <!-- Leader ability shown in UI -->
+    <LeaderItems>
+        <Row LeaderType="LEADER_WASHINGTON" Type="TRAIT_LEADER_WASHINGTON_ABILITY" Kind="KIND_TRAIT" Name="LOC_TRAIT_LEADER_WASHINGTON_ABILITY_NAME" Description="LOC_TRAIT_LEADER_WASHINGTON_ABILITY_DESCRIPTION"/>
+    </LeaderItems>
+
+    <!-- Tags for filtering -->
+    <LeaderTags>
+        <Row LeaderType="LEADER_WASHINGTON" TagType="TAG_TRAIT_MILITARISTIC"/>
+        <Row LeaderType="LEADER_WASHINGTON" TagType="TAG_TRAIT_POLITICAL"/>
+        <Row LeaderType="LEADER_WASHINGTON" TagType="TAG_GENDER_MALE"/>
+    </LeaderTags>
+
+    <!-- Leader quote for selection screen -->
+    <LeaderQuotes>
+        <Row LeaderType="LEADER_WASHINGTON" Quote="LOC_MAIN_CHAR_SELECT_LEADER_WASHINGTON_ANY"/>
+    </LeaderQuotes>
+
+    <!-- Civilization biases for all ages -->
+    <LeaderCivilizationBias>
+        <!-- Antiquity Age -->
+        <Row CivilizationDomain="AntiquityAgeCivilizations" CivilizationType="CIVILIZATION_ROME" LeaderDomain="StandardLeaders" LeaderType="LEADER_WASHINGTON" Bias="4" ReasonType="LOC_UNLOCK_PLAY_AS_WASHINGTON_ROME_TOOLTIP" ChoiceType="LOC_CREATE_GAME_STRATEGIC_CHOICE"/>
+        <Row CivilizationDomain="AntiquityAgeCivilizations" CivilizationType="CIVILIZATION_GREECE" LeaderDomain="StandardLeaders" LeaderType="LEADER_WASHINGTON" Bias="2" ReasonType="LOC_UNLOCK_PLAY_AS_WASHINGTON_GREECE_TOOLTIP" ChoiceType="LOC_CREATE_GAME_STRATEGIC_CHOICE"/>
+        <!-- Exploration Age -->
+        <Row CivilizationDomain="ExplorationAgeCivilizations" CivilizationType="CIVILIZATION_SPAIN" LeaderDomain="StandardLeaders" LeaderType="LEADER_WASHINGTON" Bias="3" ReasonType="LOC_UNLOCK_PLAY_AS_WASHINGTON_SPAIN_TOOLTIP" ChoiceType="LOC_CREATE_GAME_STRATEGIC_CHOICE"/>
+        <Row CivilizationDomain="ExplorationAgeCivilizations" CivilizationType="CIVILIZATION_INCA" LeaderDomain="StandardLeaders" LeaderType="LEADER_WASHINGTON" Bias="2" ReasonType="LOC_UNLOCK_PLAY_AS_WASHINGTON_INCA_TOOLTIP" ChoiceType="LOC_CREATE_GAME_STRATEGIC_CHOICE"/>
+        <!-- Modern Age -->
+        <Row CivilizationDomain="ModernAgeCivilizations" CivilizationType="CIVILIZATION_AMERICA" LeaderDomain="StandardLeaders" LeaderType="LEADER_WASHINGTON" Bias="4" ReasonType="LOC_UNLOCK_PLAY_AS_WASHINGTON_AMERICA_TOOLTIP" ChoiceType="LOC_CREATE_GAME_HISTORICAL_CHOICE"/>
+        <Row CivilizationDomain="ModernAgeCivilizations" CivilizationType="CIVILIZATION_FRENCH_EMPIRE" LeaderDomain="StandardLeaders" LeaderType="LEADER_WASHINGTON" Bias="3" ReasonType="LOC_UNLOCK_PLAY_AS_WASHINGTON_FRENCH_EMPIRE_TOOLTIP" ChoiceType="LOC_CREATE_GAME_STRATEGIC_CHOICE"/>
+    </LeaderCivilizationBias>
+
+    <!-- Civilization unlocks for each age -->
+    <LeaderUnlocks>
+        <Row LeaderDomain="StandardLeaders" LeaderType="LEADER_WASHINGTON" AgeDomain="StandardAges" AgeType="AGE_ANTIQUITY" Type="CIVILIZATION_ROME" Kind="KIND_CIVILIZATION" Name="LOC_CIVILIZATION_ROME_NAME" Description="LOC_CIVILIZATION_ROME_DESCRIPTION" Icon="CIVILIZATION_ROME"/>
+        <Row LeaderDomain="StandardLeaders" LeaderType="LEADER_WASHINGTON" AgeDomain="StandardAges" AgeType="AGE_ANTIQUITY" Type="CIVILIZATION_GREECE" Kind="KIND_CIVILIZATION" Name="LOC_CIVILIZATION_GREECE_NAME" Description="LOC_CIVILIZATION_GREECE_DESCRIPTION" Icon="CIVILIZATION_GREECE"/>
+        <Row LeaderDomain="StandardLeaders" LeaderType="LEADER_WASHINGTON" AgeDomain="StandardAges" AgeType="AGE_EXPLORATION" Type="CIVILIZATION_SPAIN" Kind="KIND_CIVILIZATION" Name="LOC_CIVILIZATION_SPAIN_NAME" Description="LOC_CIVILIZATION_SPAIN_DESCRIPTION" Icon="CIVILIZATION_SPAIN"/>
+        <Row LeaderDomain="StandardLeaders" LeaderType="LEADER_WASHINGTON" AgeDomain="StandardAges" AgeType="AGE_EXPLORATION" Type="CIVILIZATION_INCA" Kind="KIND_CIVILIZATION" Name="LOC_CIVILIZATION_INCA_NAME" Description="LOC_CIVILIZATION_INCA_DESCRIPTION" Icon="CIVILIZATION_INCA"/>
+        <Row LeaderDomain="StandardLeaders" LeaderType="LEADER_WASHINGTON" AgeDomain="StandardAges" AgeType="AGE_MODERN" Type="CIVILIZATION_AMERICA" Kind="KIND_CIVILIZATION" Name="LOC_CIVILIZATION_AMERICA_NAME" Description="LOC_CIVILIZATION_AMERICA_DESCRIPTION" Icon="CIVILIZATION_AMERICA"/>
+        <Row LeaderDomain="StandardLeaders" LeaderType="LEADER_WASHINGTON" AgeDomain="StandardAges" AgeType="AGE_MODERN" Type="CIVILIZATION_FRENCH_EMPIRE" Kind="KIND_CIVILIZATION" Name="LOC_CIVILIZATION_FRENCH_EMPIRE_NAME" Description="LOC_CIVILIZATION_FRENCH_EMPIRE_DESCRIPTION" Icon="CIVILIZATION_FRENCH_EMPIRE"/>
+    </LeaderUnlocks>
+</Database>

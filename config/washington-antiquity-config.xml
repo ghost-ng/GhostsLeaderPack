@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+    <!-- Antiquity Age UI: LeaderUnlocks -->
+    <LeaderUnlocks>
+        <Row LeaderDomain="StandardLeaders" LeaderType="LEADER_WASHINGTON" AgeDomain="StandardAges" AgeType="AGE_ANTIQUITY" Type="CIVILIZATION_ROME" Kind="KIND_CIVILIZATION" Name="LOC_CIVILIZATION_ROME_NAME" Description="LOC_CIVILIZATION_ROME_DESCRIPTION" Icon="CIVILIZATION_ROME"/>
+        <Row LeaderDomain="StandardLeaders" LeaderType="LEADER_WASHINGTON" AgeDomain="StandardAges" AgeType="AGE_ANTIQUITY" Type="CIVILIZATION_GREECE" Kind="KIND_CIVILIZATION" Name="LOC_CIVILIZATION_GREECE_NAME" Description="LOC_CIVILIZATION_GREECE_DESCRIPTION" Icon="CIVILIZATION_GREECE"/>
+    </LeaderUnlocks>
+
+    <!-- Antiquity Age UI: LeaderCivilizationBias -->
+    <LeaderCivilizationBias>
+        <Row CivilizationDomain="StandardCivilizations" CivilizationType="CIVILIZATION_ROME" LeaderDomain="StandardLeaders" LeaderType="LEADER_WASHINGTON" Bias="4" ReasonType="LOC_UNLOCK_PLAY_AS_WASHINGTON_ROME_TOOLTIP" ChoiceType="LOC_CREATE_GAME_STRATEGIC_CHOICE"/>
+        <Row CivilizationDomain="StandardCivilizations" CivilizationType="CIVILIZATION_GREECE" LeaderDomain="StandardLeaders" LeaderType="LEADER_WASHINGTON" Bias="2" ReasonType="LOC_UNLOCK_PLAY_AS_WASHINGTON_GREECE_TOOLTIP" ChoiceType="LOC_CREATE_GAME_STRATEGIC_CHOICE"/>
+    </LeaderCivilizationBias>
+</Database>

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+    <EnglishText>
+        <!-- ==================== LEADER NAME ==================== -->
+        <Row Tag="LOC_LEADER_WASHINGTON_NAME">
+            <Text>George Washington</Text>
+        </Row>
+
+        <!-- ==================== LEADER DESCRIPTION (for picker) ==================== -->
+        <Row Tag="LOC_LEADER_WASHINGTON_DESCRIPTION">
+            <Text>Commander of the Continental Army and first President of the United States. Washington combines military strength with diplomatic cunning - his spy network grants enhanced vision and faster espionage operations.</Text>
+        </Row>
+
+        <!-- ==================== ABILITY NAME AND DESCRIPTION ==================== -->
+        <Row Tag="LOC_TRAIT_LEADER_WASHINGTON_ABILITY_NAME">
+            <Text>Continental Army</Text>
+        </Row>
+        <Row Tag="LOC_TRAIT_LEADER_WASHINGTON_ABILITY_DESCRIPTION">
+            <Text>[BLIST][LI]Land military units cost [B]15% less [icon:YIELD_PRODUCTION] Production[/B].[LI][B]+5 [icon:STAT_COMBAT] Combat Strength[/B] when fighting on the same continent as your [icon:YIELD_CITIES] Capital.[LI][B]Culper Ring:[/B] All units gain [B]+1 sight range[/B].[LI][B]Spymaster:[/B] Military Infiltration espionage actions are [B]50% more efficient[/B].[/LIST]</Text>
+        </Row>
+
+        <!-- ==================== COMBAT PREVIEW TEXT ==================== -->
+        <Row Tag="LOC_WASHINGTON_HOMELAND_COMBAT_PREVIEW">
+            <Text>+5 [icon:STAT_COMBAT] Continental Army (Homeland)</Text>
+        </Row>
+
+        <!-- ==================== LOADING SCREEN TEXT ==================== -->
+        <Row Tag="LOC_LOADING_LEADER_INTRO_TEXT_WASHINGTON">
+            <Text>George Washington, Commander of the Continental Army, leads his forces with unwavering resolve. His mastery of defensive warfare and espionage will forge a new nation from the fires of revolution.</Text>
+        </Row>
+
+        <!-- ==================== CIVILOPEDIA ==================== -->
+        <Row Tag="LOC_PEDIA_LEADERS_WASHINGTON_CHAPTER_HISTORY_PARA_1">
+            <Text>George Washington (1732-1799) was the commanding general of the Continental Army during the American Revolutionary War and the first President of the United States. Known as the "Father of His Country," Washington's leadership was instrumental in establishing American independence and creating the foundations of the new republic. Beyond his military prowess, Washington was a master of espionage, establishing the Culper Ring - one of the first organized intelligence networks in American history - which proved crucial in outmaneuvering British forces.</Text>
+        </Row>
+        <Row Tag="LOC_PEDIA_LEADERS_WASHINGTON_CHAPTER_HISTORY_PARA_2">
+            <Text>Washington's military strategy emphasized defensive warfare on familiar territory, understanding that the Continental Army's strength lay in knowing the land and wearing down a distant enemy. His spy network used invisible ink, coded messages, and a web of informants to gather intelligence on enemy movements, giving his forces a critical advantage despite being outnumbered. This combination of conventional military leadership and unconventional intelligence operations made Washington a formidable opponent.</Text>
+        </Row>
+        <Row Tag="LOC_PEDIA_LEADERS_WASHINGTON_CHAPTER_CAPSULE_BODY">
+            <Text>George Washington leads with the Continental Army ability, combining military strength with diplomatic espionage capabilities. Land military units cost 15% less Production, allowing you to field larger armies. Units fighting on the same continent as your capital gain +5 Combat Strength, rewarding a defensive homeland strategy. All units gain +1 sight range from Washington's Culper Ring intelligence network. Military Infiltration espionage actions complete 50% faster, giving you a significant advantage in gathering information about rival civilizations.</Text>
+        </Row>
+
+        <!-- ==================== CIVILIZATION BIAS TOOLTIPS ==================== -->
+        <Row Tag="LOC_UNLOCK_PLAY_AS_WASHINGTON_ROME_TOOLTIP">
+            <Text>Washington's militaristic focus pairs well with Rome's powerful legions and expansionist culture.</Text>
+        </Row>
+        <Row Tag="LOC_UNLOCK_PLAY_AS_WASHINGTON_GREECE_TOOLTIP">
+            <Text>Greece's democratic traditions align with Washington's political philosophy of republican governance.</Text>
+        </Row>
+        <Row Tag="LOC_UNLOCK_PLAY_AS_WASHINGTON_SPAIN_TOOLTIP">
+            <Text>Spain's colonial ambitions complement Washington's defensive military strategy.</Text>
+        </Row>
+        <Row Tag="LOC_UNLOCK_PLAY_AS_WASHINGTON_INCA_TOOLTIP">
+            <Text>The Inca's mastery of homeland terrain synergizes with Washington's continental defense bonus.</Text>
+        </Row>
+        <Row Tag="LOC_UNLOCK_PLAY_AS_WASHINGTON_AMERICA_TOOLTIP">
+            <Text>Lead the nation Washington helped found, combining his Continental Army ability with American industrial might.</Text>
+        </Row>
+        <Row Tag="LOC_UNLOCK_PLAY_AS_WASHINGTON_FRENCH_EMPIRE_TOOLTIP">
+            <Text>Honor the French alliance that helped secure American independence under Washington's command.</Text>
+        </Row>
+
+    </EnglishText>
+</Database>

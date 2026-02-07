@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+    <!-- Exploration Age: LeaderCivPriorities for AI -->
+    <LeaderCivPriorities>
+        <Row Leader="LEADER_WASHINGTON" Civilization="CIVILIZATION_SPAIN" Priority="3"/>
+        <Row Leader="LEADER_WASHINGTON" Civilization="CIVILIZATION_INCA" Priority="2"/>
+    </LeaderCivPriorities>
+</Database>

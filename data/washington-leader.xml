@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+    <!-- ==================== TYPE REGISTRATION ==================== -->
+    <Types>
+        <Row Type="LEADER_WASHINGTON" Kind="KIND_LEADER"/>
+        <Row Type="TRAIT_LEADER_WASHINGTON_ABILITY" Kind="KIND_TRAIT"/>
+    </Types>
+
+    <!-- ==================== LEADER DEFINITION ==================== -->
+    <Leaders>
+        <Row
+            LeaderType="LEADER_WASHINGTON"
+            Name="LOC_LEADER_WASHINGTON_NAME"
+            IsMajorLeader="true"
+            InheritFrom="LEADER_DEFAULT"
+        />
+    </Leaders>
+
+    <!-- ==================== TRAIT DEFINITION ==================== -->
+    <Traits>
+        <Row
+            TraitType="TRAIT_LEADER_WASHINGTON_ABILITY"
+            InternalOnly="true"
+            Name="LOC_TRAIT_LEADER_WASHINGTON_ABILITY_NAME"
+            Description="LOC_TRAIT_LEADER_WASHINGTON_ABILITY_DESCRIPTION"
+        />
+    </Traits>
+
+    <!-- ==================== LEADER TRAITS ==================== -->
+    <LeaderTraits>
+        <!-- Leader ability -->
+        <Row LeaderType="LEADER_WASHINGTON" TraitType="TRAIT_LEADER_WASHINGTON_ABILITY"/>
+        <!-- Leader attributes: Militaristic and Political -->
+        <Row LeaderType="LEADER_WASHINGTON" TraitType="TRAIT_LEADER_ATTRIBUTE_MILITARISTIC"/>
+        <Row LeaderType="LEADER_WASHINGTON" TraitType="TRAIT_LEADER_ATTRIBUTE_POLITICAL"/>
+        <!-- Victory preferences: Military focus across all ages -->
+        <Row LeaderType="LEADER_WASHINGTON" TraitType="TRAIT_AQ_MILITARY_VICTORY"/>
+        <Row LeaderType="LEADER_WASHINGTON" TraitType="TRAIT_EX_MILITARY_VICTORY"/>
+        <Row LeaderType="LEADER_WASHINGTON" TraitType="TRAIT_MO_MILITARY_VICTORY"/>
+    </LeaderTraits>
+
+    <!-- ==================== TRAIT MODIFIERS ==================== -->
+    <TraitModifiers>
+        <!-- Continental Army: 15% cheaper land military units -->
+        <Row TraitType="TRAIT_LEADER_WASHINGTON_ABILITY" ModifierId="WASHINGTON_MOD_LAND_UNIT_PRODUCTION"/>
+        <!-- Continental Army: +5 Combat Strength on home continent -->
+        <Row TraitType="TRAIT_LEADER_WASHINGTON_ABILITY" ModifierId="WASHINGTON_MOD_HOMELAND_COMBAT"/>
+        <!-- Culper Ring: +1 Sight for all units -->
+        <Row TraitType="TRAIT_LEADER_WASHINGTON_ABILITY" ModifierId="WASHINGTON_MOD_UNIT_SIGHT"/>
+        <!-- Culper Ring: Military Infiltration 50% faster -->
+        <Row TraitType="TRAIT_LEADER_WASHINGTON_ABILITY" ModifierId="WASHINGTON_MOD_MILITARY_INFILTRATION"/>
+    </TraitModifiers>
+
+    <!-- ==================== LEADER QUOTE (Selection Screen) ==================== -->
+    <TypeQuotes>
+        <Row Type="LEADER_WASHINGTON" Quote="LOC_MAIN_CHAR_SELECT_LEADER_WASHINGTON_ANY"/>
+    </TypeQuotes>
+</Database>

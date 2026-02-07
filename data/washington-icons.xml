@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- all of these are extensionless -->
+<Database>
+    <IconDefinitions>
+        <!-- leader icon for 'preferred civ' picker menu and in game civ leaderhead banners -->
+        <!-- no ext because some screens (leaderhead abilities in game screen) add .png -->
+        <Row>
+            <ID>LEADER_WASHINGTON</ID>
+            <Path>fs://game/ghostsleaderpack/art/leaders/leader_256</Path>
+            <IconSize>256</IconSize>
+        </Row>
+        <!-- leader icon for leader picker UI (circular portrait) -->
+        <!-- Icon is directly loaded without adding .png -->
+        <Row>
+            <ID>LEADER_WASHINGTON</ID>
+            <Path>fs://game/ghostsleaderpack/art/leaders/washington_portrait_circle_transparent.png</Path>
+            <Context>CIRCLE_MASK</Context>
+            <IconSize>256</IconSize>
+        </Row>
+        <!-- leader happy -->
+        <Row>
+            <ID>LEADER_WASHINGTON_HAPPY</ID>
+            <Path>fs://game/ghostsleaderpack/art/leaders/leader_256</Path>
+            <Context>LEADER_HAPPY</Context>
+			<IconSize>256</IconSize>
+        </Row>
+        <!-- leader angry -->
+        <Row>
+            <ID>LEADER_WASHINGTON_ANGRY</ID>
+            <Path>fs://game/ghostsleaderpack/art/leaders/leader_256</Path>
+            <Context>LEADER_ANGRY</Context>
+            <IconSize>256</IconSize>
+        </Row>
+    </IconDefinitions>
+</Database>

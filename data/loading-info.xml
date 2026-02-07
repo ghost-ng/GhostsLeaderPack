@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+    <LoadingInfo_Leaders>
+        <!-- Loading screen and in game main menu, loads as is, no appended png-->
+        <Row LeaderType="LEADER_WASHINGTON" LeaderText="LOC_LOADING_LEADER_INTRO_TEXT_WASHINGTON" LeaderImage="art/leaders/washington_body_loading.png"/>
+    </LoadingInfo_Leaders>
+</Database>

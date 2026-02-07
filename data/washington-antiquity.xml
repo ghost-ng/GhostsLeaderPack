@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+    <!-- Antiquity Age: LeaderCivPriorities for AI -->
+    <LeaderCivPriorities>
+        <Row Leader="LEADER_WASHINGTON" Civilization="CIVILIZATION_ROME" Priority="4"/>
+        <Row Leader="LEADER_WASHINGTON" Civilization="CIVILIZATION_GREECE" Priority="2"/>
+    </LeaderCivPriorities>
+</Database>

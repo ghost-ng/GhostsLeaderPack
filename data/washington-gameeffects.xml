@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameEffects xmlns="GameEffects">
+
+    <!-- ==================== CONTINENTAL ARMY MODIFIERS ==================== -->
+
+    <!--
+        Effect 1: Land military units cost 15% less Production
+        Uses EFFECT_CITY_ADJUST_UNIT_PRODUCTION with a negative percent for discount
+    -->
+    <Modifier id="WASHINGTON_MOD_LAND_UNIT_PRODUCTION"
+              collection="COLLECTION_PLAYER_CITIES"
+              effect="EFFECT_CITY_ADJUST_UNIT_PRODUCTION">
+        <SubjectRequirements type="REQUIREMENTSET_TEST_ALL">
+            <Requirement type="REQUIREMENT_UNIT_DOMAIN_MATCHES">
+                <Argument name="UnitDomain">DOMAIN_LAND</Argument>
+            </Requirement>
+        </SubjectRequirements>
+        <Argument name="Percent">-15</Argument>
+    </Modifier>
+
+    <!--
+        Effect 2: +5 Combat Strength when fighting on the same continent as capital
+        Uses REQUIREMENT_PLOT_IS_HOMELANDS to check if on home continent
+    -->
+    <RequirementSet id="REQSET_WASHINGTON_HOMELAND" type="REQUIREMENTSET_TEST_ALL">
+        <Requirement type="REQUIREMENT_PLOT_IS_HOMELANDS"/>
+    </RequirementSet>
+
+    <Modifier id="WASHINGTON_MOD_HOMELAND_COMBAT"
+              collection="COLLECTION_PLAYER_UNITS"
+              effect="EFFECT_ADJUST_UNIT_STRENGTH_MODIFIER">
+        <SubjectRequirements type="REQUIREMENTSET_TEST_ALL">
+            <Requirement type="REQUIREMENT_UNIT_DOMAIN_MATCHES">
+                <Argument name="UnitDomain">DOMAIN_LAND</Argument>
+            </Requirement>
+            <Requirement type="REQUIREMENT_REQUIREMENTSET_IS_MET">
+                <Argument name="RequirementSetId">REQSET_WASHINGTON_HOMELAND</Argument>
+            </Requirement>
+        </SubjectRequirements>
+        <Argument name="Amount">5</Argument>
+        <String context="Preview">LOC_WASHINGTON_HOMELAND_COMBAT_PREVIEW</String>
+    </Modifier>
+
+    <!-- ==================== CULPER RING MODIFIERS ==================== -->
+
+    <!--
+        Effect 3: +1 Sight Range for all units (Culper Ring intelligence network)
+        Represents Washington's extensive spy network gathering intelligence
+    -->
+    <Modifier id="WASHINGTON_MOD_UNIT_SIGHT"
+              collection="COLLECTION_PLAYER_UNITS"
+              effect="EFFECT_ADJUST_UNIT_SIGHT">
+        <Argument name="Amount">1</Argument>
+    </Modifier>
+
+    <!--
+        Effect 4: Military Infiltration espionage actions are 50% more efficient
+        Represents Washington's expertise in gathering military intelligence
+    -->
+    <Modifier id="WASHINGTON_MOD_MILITARY_INFILTRATION"
+              collection="COLLECTION_OWNER"
+              effect="EFFECT_DIPLOMACY_ADJUST_DIPLOMATIC_ACTION_TYPE_EFFICIENCY">
+        <Argument name="ActionType">DIPLOMACY_ACTION_ESPIONAGE_MILITARY_INFILTRATION</Argument>
+        <Argument name="Percent">50</Argument>
+    </Modifier>
+
+</GameEffects>

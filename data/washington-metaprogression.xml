@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+    <!-- Metaprogression / Level Unlock System for Washington -->
+
+    <!-- Define level thresholds -->
+    <LeaderLevels>
+        <Row LeaderType="LEADER_WASHINGTON" Level="1" XPRequired="0"/>
+        <Row LeaderType="LEADER_WASHINGTON" Level="2" XPRequired="100"/>
+        <Row LeaderType="LEADER_WASHINGTON" Level="3" XPRequired="250"/>
+        <Row LeaderType="LEADER_WASHINGTON" Level="4" XPRequired="500"/>
+        <Row LeaderType="LEADER_WASHINGTON" Level="5" XPRequired="1000"/>
+        <Row LeaderType="LEADER_WASHINGTON" Level="6" XPRequired="1750"/>
+        <Row LeaderType="LEADER_WASHINGTON" Level="7" XPRequired="2750"/>
+        <Row LeaderType="LEADER_WASHINGTON" Level="8" XPRequired="4000"/>
+        <Row LeaderType="LEADER_WASHINGTON" Level="9" XPRequired="5500"/>
+        <Row LeaderType="LEADER_WASHINGTON" Level="10" XPRequired="7500"/>
+    </LeaderLevels>
+
+    <!-- Register unlock types -->
+    <Types>
+        <Row Type="UNLOCK_LEADER_WASHINGTON_LEVEL_1" Kind="KIND_UNLOCK"/>
+        <Row Type="UNLOCK_LEADER_WASHINGTON_LEVEL_2" Kind="KIND_UNLOCK"/>
+        <Row Type="UNLOCK_LEADER_WASHINGTON_LEVEL_3" Kind="KIND_UNLOCK"/>
+        <Row Type="UNLOCK_LEADER_WASHINGTON_LEVEL_4" Kind="KIND_UNLOCK"/>
+        <Row Type="UNLOCK_LEADER_WASHINGTON_LEVEL_5" Kind="KIND_UNLOCK"/>
+        <Row Type="UNLOCK_LEADER_WASHINGTON_LEVEL_6" Kind="KIND_UNLOCK"/>
+        <Row Type="UNLOCK_LEADER_WASHINGTON_LEVEL_7" Kind="KIND_UNLOCK"/>
+        <Row Type="UNLOCK_LEADER_WASHINGTON_LEVEL_8" Kind="KIND_UNLOCK"/>
+        <Row Type="UNLOCK_LEADER_WASHINGTON_LEVEL_9" Kind="KIND_UNLOCK"/>
+        <Row Type="UNLOCK_LEADER_WASHINGTON_LEVEL_10" Kind="KIND_UNLOCK"/>
+    </Types>
+
+    <!-- Map unlocks to levels -->
+    <LeaderUnlocks>
+        <Row LeaderType="LEADER_WASHINGTON" UnlockType="UNLOCK_LEADER_WASHINGTON_LEVEL_1" UnlockLevel="1"/>
+        <Row LeaderType="LEADER_WASHINGTON" UnlockType="UNLOCK_LEADER_WASHINGTON_LEVEL_2" UnlockLevel="2"/>
+        <Row LeaderType="LEADER_WASHINGTON" UnlockType="UNLOCK_LEADER_WASHINGTON_LEVEL_3" UnlockLevel="3"/>
+        <Row LeaderType="LEADER_WASHINGTON" UnlockType="UNLOCK_LEADER_WASHINGTON_LEVEL_4" UnlockLevel="4"/>
+        <Row LeaderType="LEADER_WASHINGTON" UnlockType="UNLOCK_LEADER_WASHINGTON_LEVEL_5" UnlockLevel="5"/>
+        <Row LeaderType="LEADER_WASHINGTON" UnlockType="UNLOCK_LEADER_WASHINGTON_LEVEL_6" UnlockLevel="6"/>
+        <Row LeaderType="LEADER_WASHINGTON" UnlockType="UNLOCK_LEADER_WASHINGTON_LEVEL_7" UnlockLevel="7"/>
+        <Row LeaderType="LEADER_WASHINGTON" UnlockType="UNLOCK_LEADER_WASHINGTON_LEVEL_8" UnlockLevel="8"/>
+        <Row LeaderType="LEADER_WASHINGTON" UnlockType="UNLOCK_LEADER_WASHINGTON_LEVEL_9" UnlockLevel="9"/>
+        <Row LeaderType="LEADER_WASHINGTON" UnlockType="UNLOCK_LEADER_WASHINGTON_LEVEL_10" UnlockLevel="10"/>
+    </LeaderUnlocks>
+</Database>

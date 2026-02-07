@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+    <!-- Exploration Age UI: LeaderUnlocks -->
+    <LeaderUnlocks>
+        <Row LeaderDomain="StandardLeaders" LeaderType="LEADER_WASHINGTON" AgeDomain="StandardAges" AgeType="AGE_EXPLORATION" Type="CIVILIZATION_SPAIN" Kind="KIND_CIVILIZATION" Name="LOC_CIVILIZATION_SPAIN_NAME" Description="LOC_CIVILIZATION_SPAIN_DESCRIPTION" Icon="CIVILIZATION_SPAIN"/>
+        <Row LeaderDomain="StandardLeaders" LeaderType="LEADER_WASHINGTON" AgeDomain="StandardAges" AgeType="AGE_EXPLORATION" Type="CIVILIZATION_INCA" Kind="KIND_CIVILIZATION" Name="LOC_CIVILIZATION_INCA_NAME" Description="LOC_CIVILIZATION_INCA_DESCRIPTION" Icon="CIVILIZATION_INCA"/>
+    </LeaderUnlocks>
+
+    <!-- Exploration Age UI: LeaderCivilizationBias -->
+    <LeaderCivilizationBias>
+        <Row CivilizationDomain="StandardCivilizations" CivilizationType="CIVILIZATION_SPAIN" LeaderDomain="StandardLeaders" LeaderType="LEADER_WASHINGTON" Bias="3" ReasonType="LOC_UNLOCK_PLAY_AS_WASHINGTON_SPAIN_TOOLTIP" ChoiceType="LOC_CREATE_GAME_STRATEGIC_CHOICE"/>
+        <Row CivilizationDomain="StandardCivilizations" CivilizationType="CIVILIZATION_INCA" LeaderDomain="StandardLeaders" LeaderType="LEADER_WASHINGTON" Bias="2" ReasonType="LOC_UNLOCK_PLAY_AS_WASHINGTON_INCA_TOOLTIP" ChoiceType="LOC_CREATE_GAME_STRATEGIC_CHOICE"/>
+    </LeaderCivilizationBias>
+</Database>

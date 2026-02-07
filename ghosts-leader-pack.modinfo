@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="ghostsleaderpack" version="1" xmlns="ModInfo">
+    <Properties>
+        <Name>Ghosts Leader Pack: George Washington</Name>
+        <Description>Adds George Washington as a playable leader with the "Continental Army" ability. Military Bonuses: Land military units cost 15% less Production. +5 Combat Strength on home continent. Diplomatic/Espionage Bonuses: +1 sight range for all units (Culper Ring intelligence network). Military Infiltration espionage actions 50% more efficient.</Description>
+        <Authors>Ghost-ng</Authors>
+        <AffectsSavedGames>1</AffectsSavedGames>
+    </Properties>
+    <Dependencies>
+        <Mod id="base-standard" title="LOC_MODULE_BASE_STANDARD_NAME"/>
+    </Dependencies>
+    <ActionCriteria>
+        <Criteria id="always">
+            <AlwaysMet></AlwaysMet>
+        </Criteria>
+    </ActionCriteria>
+    <ActionGroups>
+        <!-- Game scope: Database and effects -->
+        <ActionGroup id="game-main" scope="game" criteria="always">
+            <Actions>
+                <UIScripts>
+                    <Item>ui/game.js</Item>
+                </UIScripts>
+                <ImportFiles>
+                    <!-- Loading game screen and in game main menu -->
+                    <Item>art/leaders/washington_body_loading.png</Item>
+                    <!-- In game leaderhead -->
+                    <Item>art/leaders/leader_256.png</Item>
+                    <!-- leader expressions -->
+                    <Item>art/leaders/leader_256_happy.png</Item>
+                    <Item>art/leaders/leader_256_angry.png</Item>
+                </ImportFiles>
+                <UpdateIcons>
+                    <Item>data/washington-icons.xml</Item>
+                </UpdateIcons>
+                <UpdateDatabase>
+                    <Item>data/washington-leader.xml</Item>
+                    <Item>data/washington-gameeffects.xml</Item>
+                    <Item>data/loading-info.xml</Item>
+                </UpdateDatabase>
+                <UpdateText>
+                    <Item>text/washington-text.xml</Item>
+                    <Item>text/LeaderDialog_Washington.xml</Item>
+                </UpdateText>
+            </Actions>
+        </ActionGroup>
+
+        <!-- Shell scope: Config for leader picker UI -->
+        <ActionGroup id="shell-main" scope="shell" criteria="always">
+            <Actions>
+                <UIScripts>
+                    <Item>ui/shell.js</Item>
+                </UIScripts>
+                <ImportFiles>
+                    <Item>ui/shell.js</Item>
+                    <Item>art/leaders/leader_256.png</Item>
+                    <Item>art/leaders/washington_portrait_circle_transparent.png</Item>
+                    <Item>art/leaders/washington_body_loading.png</Item>
+                    <!-- Background image to cover the 3D fallback silhouette (16:9 aspect ratio, e.g. 1920x1080) -->
+                    <Item>art/leaders/washington_background.png</Item>
+                </ImportFiles>
+                <UpdateIcons>
+                    <Item>data/washington-icons.xml</Item>
+                </UpdateIcons>
+                <UpdateDatabase>
+                    <Item>data/washington-config.xml</Item>
+                </UpdateDatabase>
+                <UpdateText>
+                    <Item>text/washington-text.xml</Item>
+                    <Item>text/LeaderDialog_Washington.xml</Item>
+                </UpdateText>
+            </Actions>
+        </ActionGroup>
+    </ActionGroups>
+</Mod>
